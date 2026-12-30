@@ -246,6 +246,26 @@
           }
         }
       }
+    },
+    "yumistra.voice-changer": {
+      "name": "Voice Changer",
+      "description": "Change how your mic sounds in voice channels.",
+      "author": "Yumistra",
+      "icon": "MicrophoneIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://fshinz.github.io/sid/pool/yumistra.voice-changer@1.0.0.zip",
+          "sha256": "e748b339b784bd307b85008f9dacc129c3ad0ddc1b5ef2dfbf1bdb49ce87e946",
+          "size": 16751,
+          "dependencies": {
+            "valenced.api": {},
+            "discord": {}
+          }
+        }
+      }
     }
   }
 }
